@@ -1,4 +1,4 @@
-# 💫 Hi 👋, Abhishek Kumar
+# 💫 Hi 👋, My Self Abhishek Kumar
 **Data Analytics Enthusiast | Turning Data into Insights with SQL, Python, Excel & Power BI
 
 Email Me 👉 ✉️ **rkumarabhishek018@gmail.com** For Collaboration/Project or Anything Else. 😊😊
